@@ -1,0 +1,77 @@
+
+
+    .cotainner {
+        width: 500px;
+        margin: 50px auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        background-color: #f9f9f9;
+        font-family: Arial, sans-serif;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+
+    .left {
+        flex: 30%; 
+        text-align: left;
+        line-height: 45px;
+        font-weight: bold;
+    }
+
+    .right {
+        flex: 70%;
+        line-height: 40px;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="number"],
+    input[type="email"] {
+        width: 90%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        box-sizing: border-box; 
+    }
+    input[readonly] {
+        background-color: #eee;
+        cursor: not-allowed;
+    }
+
+    input[type="radio"] {
+        margin-right: 5px;
+        margin-left: 10px;
+    }
+
+    input[type="submit"], 
+    input[type="reset"] {
+        padding: 10px 25px;
+        margin: 20px 10px 0 0;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    input[type="submit"] {
+        background-color: #28a745;
+        color: white;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #218838;
+    }
+
+    input[type="reset"] {
+        background-color: #dc3545;
+        color: white;
+    }
+
+    input[type="reset"]:hover {
+        background-color: #c82333;
+    }

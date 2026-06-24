@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f1f5f9;
+}
+
+
+.menu{
+    background:linear-gradient(90deg,#0f172a,#1e3a8a);
+    padding:18px 40px;
+    display:flex;
+    gap:35px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:500;
+    transition:0.3s;
+    position:relative;
+}
+
+.menu a:hover{
+    color:#93c5fd;
+}
+
+.menu a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:#93c5fd;
+    transition:0.3s;
+}
+
+.menu a:hover::after{
+    width:100%;
+}
+
+.content{
+    width:90%;
+    margin:auto;
+    margin-top:40px;
+}
+
+.content h1{
+    font-size:50px;
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.content h2{
+    font-size:28px;
+    color:#475569;
+    margin-bottom:25px;
+}
+
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    line-height:1.8;
+}
+
+.hero{
+    width:100%;
+    height:500px;
+
+    background-image:url('../Image/ktx.png');
+
+    background-size:cover;
+    background-position:center;
+
+    border-radius:25px;
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    padding-left:60px;
+}
+
+.overlay h1{
+    color:white;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.overlay p{
+    color:#e2e8f0;
+    font-size:22px;
+    width:600px;
+    line-height:1.8;
+}
+
+.designer{
+    text-align:center;
+    margin:25px 0;
+    color:#64748b;
+    font-size:15px;
+    font-weight:500;
+    letter-spacing:1px;
+}

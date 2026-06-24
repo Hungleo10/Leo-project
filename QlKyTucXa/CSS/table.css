@@ -1,0 +1,45 @@
+h2{
+    text-align:center;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+table th{
+    background:#1e293b;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+.them{
+    background:green;
+    color:white;
+    padding:8px 12px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.sua{
+    background:orange;
+    color:white;
+    padding:6px 10px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.xoa{
+    background:red;
+    color:white;
+    padding:6px 10px;
+    text-decoration:none;
+    border-radius:5px;
+}
